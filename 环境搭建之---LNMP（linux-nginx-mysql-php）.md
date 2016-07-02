@@ -9,6 +9,10 @@
 
 ## 安装ubuntu
 　　在VirtualBox界面上点击新建，选择已经下载好的ubuntu镜像文件进行安装。安装过程中创建用户及密码，同时设置root密码。这里安装时间较长，耐心等待。
+　　安装完成之后，尽力命令窗口（ctrl+alt+f2），更新ubuntu
+
+    apt-get update
+    apt-get upgrade
 
 ## 安装nginx
 　　ubuntu非常友好，Ubuntu团队在默认库里提供了一个Nginx包。因此，可以直接使用下面命令安装：  
@@ -28,4 +32,5 @@
 
     sudo service nginx restart
 
-## Mysql安装
+## php和mysql安装
+
