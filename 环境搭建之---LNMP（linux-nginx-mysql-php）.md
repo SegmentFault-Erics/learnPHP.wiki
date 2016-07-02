@@ -1,11 +1,11 @@
 ## 准备工作
 　　由于大多数办公环境都是在windows操作系统之下，以window10为例，搭建LNMP环境。   
-　　首先，选择一个虚拟机，主要有VirtualBox、VMvware Workstation、Virtual PC等，本文以VirtualBox为例。然后选择一个Linux操作系统，主要有redHat、Fedora、centOS和Debian、ubuntu、Mint，前三个为rehat系，后三个为debian系。此外还有Slackware、Gentoo等，本文选择redhat系的centOS为例。  
+　　首先，选择一个虚拟机，主要有VirtualBox、VMvware Workstation、Virtual PC等，本文以VirtualBox为例。然后选择一个Linux操作系统，主要有redHat、Fedora、centOS和Debian、ubuntu、Mint，前三个为rehat系，后三个为debian系。此外还有Slackware、Gentoo等，本文选择debian系的ubuntu为例。  
 　　VirtualBox下载地址：[http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html "VirtualBox")  
-　　centOS下载地址：[http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1511.iso](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1511.iso "centOS")  
+　　ubuntu下载地址：[http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop "ubuntu")  
 　　
 ## 安装VirtualBox
 　　安装VirtualBox比较简单，完全图形界面安装。安装完成之后启动VirtualBOx。
 
-## 安装centOS
-　　在VirtualBox界面上点击新建，选择已经下载好的centOS镜像文件进行安装。安装过程中创建用户及密码，同时设置root密码。这里安装时间较长，耐心等待。
+## 安装ubuntu
+　　在VirtualBox界面上点击新建，选择已经下载好的ubuntu镜像文件进行安装。安装过程中创建用户及密码，同时设置root密码。这里安装时间较长，耐心等待。
