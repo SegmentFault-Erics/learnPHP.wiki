@@ -1,6 +1,6 @@
 ## 准备工作
 　　由于大多数办公环境都是在windows操作系统之下，以window10为例，搭建LNMP环境。   
-　　首先，选择一个虚拟机，主要有VirtualBox、VMvware Workstation、Virtual PC等，本文以VirtualBox为例。然后选择一个Linux操作系统，主要有redHat、Fedora、centOS和Debian、ubuntu、Mint，前三个为rehat系，后三个为debian系。此外还有Slackware、Gentoo等，本文选择debian系的ubuntu为例。  
+<p>　　首先，选择一个虚拟机，主要有VirtualBox、VMvware Workstation、Virtual PC等，本文以VirtualBox为例。然后选择一个Linux操作系统，主要有redHat、Fedora、centOS和Debian、ubuntu、Mint，前三个为rehat系，后三个为debian系。此外还有Slackware、Gentoo等，本文选择debian系的ubuntu为例。</p>
 　　VirtualBox下载地址：[http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html "VirtualBox")  
 　　ubuntu下载地址：[http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop "ubuntu")  
 　　
